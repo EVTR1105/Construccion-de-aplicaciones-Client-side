@@ -1,0 +1,117 @@
+/* Contenedor de todas las tarjetas */
+.tvshow-list {
+  display: flex;
+  flex-wrap: wrap; /* Permite que las tarjetas pasen a otra fila */
+  justify-content: center; /* Centra las tarjetas horizontalmente */
+  gap: 20px; /* Espacio entre tarjetas */
+  padding: 20px;
+  min-height: 100vh; /* Que ocupe toda la pantalla */
+}
+
+/* Tarjeta individual */
+.tvshow-card {
+  position: relative; /* Necesario para posicionar el botón */
+  display: flex;
+  flex-direction: column;
+  background-color: #111; /* Negro uniforme */
+  color: #f0f0f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 300px; /* Ancho fijo */
+  height: 450px; /* Alto fijo */
+}
+
+.tvshow-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+}
+
+/* Imagen de la tarjeta */
+.tvshow-image {
+  width: 100%;
+  height: 60%; /* Ocupa el 60% del alto de la tarjeta */
+  overflow: hidden;
+}
+
+.tvshow-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Muestra la imagen completa sin recortar */
+  display: block;
+  background-color: #111; /* Fondo negro si la imagen no ocupa todo */
+}
+
+/* Contenido de la tarjeta */
+.tvshow-content {
+  padding: 10px;
+  height: 50%; /* Ocupa el 40% restante de la tarjeta */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tvshow-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.tvshow-content p {
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.tvshow-content a {
+  color: #00aaff;
+  text-decoration: none;
+}
+
+.tvshow-content a:hover {
+  text-decoration: underline;
+}
+
+/* Botón de detalles alineado abajo a la derecha */
+.tvshow-detail-button {
+  position: absolute;
+  bottom: 10px; /* Espaciado inferior */
+  right: 10px; /* Espaciado derecho */
+}
+
+.tvshow-modal-button {
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  background-color: #ffcc00;
+  color: #111;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tvshow-modal-button:hover {
+  background-color: #e6b800;
+}
+
+/* Responsive: ajustar tarjetas en pantallas más pequeñas */
+@media (max-width: 768px) {
+  .tvshow-card {
+    width: 45%;
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tvshow-card {
+    width: 90%;
+    height: 400px;
+  }
+}
+
+.tvshowcards {
+  display: flex;
+  flex-direction: column; /* Apila hijos verticalmente */
+  align-items: center;
+  margin-bottom: 30px;
+}

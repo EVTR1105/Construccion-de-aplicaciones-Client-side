@@ -1,0 +1,86 @@
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+/* Botones numerados */
+.ant-pagination-item {
+  border: 2px solid #facc15 !important; /* Amarillo */
+  background-color: transparent !important;
+  border-radius: 8px !important;
+}
+
+.ant-pagination-item a {
+  color: #facc15 !important;
+  font-weight: bold;
+}
+
+/* Hover número */
+.ant-pagination-item:hover {
+  background-color: white !important;
+  border-color: white !important;
+}
+
+.ant-pagination-item:hover a {
+  color: #000 !important;
+}
+
+/* Página activa */
+.ant-pagination-item-active {
+  background-color: #facc15 !important;
+  border-color: #facc15 !important;
+}
+
+.ant-pagination-item-active a {
+  color: black !important;
+}
+
+/* Flechas anterior/siguiente */
+.ant-pagination-prev .ant-pagination-item-link,
+.ant-pagination-next .ant-pagination-item-link {
+  border: 2px solid #facc15 !important;
+  background-color: transparent !important;
+  color: white !important; /* Flechas blancas */
+}
+
+/* Hover en flechas */
+.ant-pagination-prev:hover .ant-pagination-item-link,
+.ant-pagination-next:hover .ant-pagination-item-link {
+  background-color: white !important;
+  color: black !important;
+  border-color: white !important;
+}
+
+/* Deshabilitado */
+.ant-pagination-disabled .ant-pagination-item-link {
+  border-color: #666 !important;
+  color: #666 !important;
+}
+
+/* << y >> (flechitas intermedias) */
+.ant-pagination-jump-prev
+  .ant-pagination-item-container
+  .ant-pagination-item-link-icon,
+.ant-pagination-jump-next
+  .ant-pagination-item-container
+  .ant-pagination-item-link-icon {
+  color: white !important; /* Flechas blancas */
+}
+
+.ant-pagination-jump-prev
+  .ant-pagination-item-container
+  .ant-pagination-item-ellipsis,
+.ant-pagination-jump-next
+  .ant-pagination-item-container
+  .ant-pagination-item-ellipsis {
+  color: white !important; /* Puntos suspensivos blancos */
+}
+
+/* Eliminar borde de las flechas intermedias */
+.ant-pagination-jump-prev,
+.ant-pagination-jump-next {
+  border: none !important;
+  background: transparent !important;
+}

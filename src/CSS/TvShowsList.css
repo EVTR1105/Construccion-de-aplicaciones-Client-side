@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.tvshow-list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f2a3a, #2c3e50); /* fondo suave */
+  font-family: "Arial", sans-serif;
+}
+
+/* SearchForm centrado */
+.search-container {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  padding: 5px 15px;
+  border-radius: 12px;
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.5
+  ); /* fondo semi-transparente para el form */
+}
+
+/* Input de búsqueda */
+.search-container input[type="search"] {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background-color: #222;
+  color: #f0f0f0;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.search-container input[type="search"]:focus {
+  background-color: #333;
+  box-shadow: 0 0 5px #00aaff;
+}
+
+/* Botón de búsqueda (si tu form tiene uno) */
+.search-container button {
+  margin-left: 10px;
+  margin-top: 10px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.search-container button:hover {
+  transform: scale(1.1);
+  background-color: #e6b800;
+}
+
+/* Lista de tarjetas */
+.tvshow-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Botones de paginación */
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.button-container button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #ffcc00;
+  color: #0d0d0d;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.button-container button:hover {
+  transform: translateY(-2px);
+  background-color: #e6b800;
+}
+
+.button-container button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+/* Responsive: tarjetas se ajustan en pantallas pequeñas */
+@media (max-width: 768px) {
+  .tvshow-list {
+    gap: 15px;
+  }
+  .search-container {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .tvshow-list {
+    gap: 10px;
+  }
+  .search-container input[type="search"] {
+    width: 70%;
+  }
+}
